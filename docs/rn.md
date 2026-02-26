@@ -9,17 +9,19 @@ Usuários inativos por mais de 90 dias devem ser marcados como inativos.
 ### RN03 — Limite de tentativas de login
 Após 5 tentativas inválidas, a conta deve ser temporariamente bloqueada.
 
-### RNF04 — Disponibilidade
-O sistema deve ficar disponível 99,5% do tempo, excluindo manutenções programadas.
+### RN04 — Valor mínimo de transferência
+O valor mínimo para uma transferência é de R$ 1,00.
 
-### RNF05 — Escalabilidade
-O sistema deve suportar até 5.000 usuários simultâneos sem perda de desempenho.
+### RN05 — Limite de transações diárias
+O usuário não pode realizar mais de 10 transferências em um único dia.
 
-### RNF06 — Backup automático
-O sistema deve realizar backup automático do banco de dados a cada 24 horas.
+### RN06 — Validação de e-mail
+O usuário só pode acessar o sistema após validar o e-mail de cadastro.
 
-### RNF07 — Criptografia
-Os dados pessoais dos usuários devem ser armazenados de forma criptografada no banco de dados.
+### RN07 — CPF obrigatório
+O CPF deve ser informado e validado no momento do cadastro.
 
-### RNF08 — Acessibilidade
-O sistema deve seguir as diretrizes WCAG 2.1 para garantir acessibilidade a usuários com deficiência.
+### RN08 — Alteração de senha no primeiro acesso
+O sistema deve obrigar o usuário a alterar a senha temporária no primeiro login.
+
+
